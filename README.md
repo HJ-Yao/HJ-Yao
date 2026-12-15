@@ -1,26 +1,27 @@
-### Hi! I'm Hongjie Yao
-
-<!-- 技术栈徽章 -->
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![MyBatis-Plus](https://img.shields.io/badge/MyBatis_Plus-000000?style=flat-square&logo=mybatis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
-![LangChain4J](https://img.shields.io/badge/LangChain4J-7928CA?style=flat-square&logo=openai&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<a href="https://yhjyhj.cn">
+  <picture>
+    <source media="(max-width: 540px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/terminal-mobile-dark-static.svg">
+    <source media="(max-width: 540px) and (prefers-reduced-motion: reduce)" srcset="./assets/terminal-mobile-light-static.svg">
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/terminal-dark-static.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal-light-static.svg">
+    <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/terminal-mobile-dark.svg">
+    <source media="(max-width: 540px)" srcset="./assets/terminal-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
+    <img src="./assets/terminal-light.svg" width="840" alt="Hongjie Yao — Full-stack Engineer and AI Agent Developer. Visit my personal website.">
+  </picture>
+</a>
 
 #### About Me
+
 I'm an undergraduate student from Fuzhou, China, studying Software Engineering at Fujian University of Technology.
 
 I focus on **full-stack development and AI Agent applications**, mainly with Java and Python. I enjoy turning ideas into useful products, with care for clear design, smooth experiences, and reliable systems.
 
-More about my projects and experience: **[Visit my personal website](https://yhjyhj.cn)**.
+![Java](https://img.shields.io/badge/Java-3B4154?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3B4154?style=flat-square&logo=python&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3B4154?style=flat-square&logo=springboot&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-3B4154?style=flat-square&logo=langgraph&logoColor=white)
+![React](https://img.shields.io/badge/React-3B4154?style=flat-square&logo=react&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-3B4154?style=flat-square&logo=docker&logoColor=white)
 
-#### Get in Touch
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yaohongjie2025@163.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HJ-Yao)
+**[Visit my personal website](https://yhjyhj.cn)** · [Email](mailto:yaohongjie2025@163.com)
